@@ -17,7 +17,7 @@ Backup preparado em **11/12/2026**, com código, banco contendo **100 eventos fi
 
 ## Prints
 
-Capturas da versão local do projeto, feitas em 11/12/2026.
+Capturas do projeto em 11/12/2026. Os prints de cadastro e edição foram fornecidos pelo autor.
 
 ### Home
 
@@ -27,11 +27,11 @@ Capturas da versão local do projeto, feitas em 11/12/2026.
 
 ### Cadastro
 
-![Formulário de cadastro](docs/prints/cadastro.jpg)
+![Formulário de cadastro](docs/prints/cadastro.png)
 
 ### Edição
 
-![Formulário de edição](docs/prints/edicao.jpg)
+![Formulário de edição](docs/prints/edicao.png)
 
 ### Eventos cadastrados
 

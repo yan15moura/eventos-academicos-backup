@@ -74,9 +74,9 @@
       "sha256": "7283b3cde061479dfc3b4b32d23b6ecb153c1dbcac2b77acb604cac31d8a00f0"
     },
     {
-      "caminho": "docs/prints/cadastro.jpg",
-      "bytes": 29928,
-      "sha256": "64f2ef9386d0b81d54f162105afe9d376d40247df4f81a01df489536d47e3e0b"
+      "caminho": "docs/prints/cadastro.png",
+      "bytes": 73986,
+      "sha256": "b5186f6e3974e400c6cfbde7d2bb89aea443483727f735f338ce572c55ea8ac7"
     },
     {
       "caminho": "docs/prints/conexao.jpg",
@@ -84,9 +84,9 @@
       "sha256": "5fdfc6dee662dc936c121c782c232c38e131763458325a7a15de7ad5540dec98"
     },
     {
-      "caminho": "docs/prints/edicao.jpg",
-      "bytes": 35550,
-      "sha256": "7e82067dc739adf72fca14e260755274578ae76eefa145199d8bc3431bad90d0"
+      "caminho": "docs/prints/edicao.png",
+      "bytes": 98578,
+      "sha256": "fdd4152665d54ca3afcfff23c43b182aaf8daf6027876e124598563a0a2da235"
     },
     {
       "caminho": "docs/prints/home-completa.jpg",
@@ -175,8 +175,8 @@
     },
     {
       "caminho": "README.md",
-      "bytes": 4004,
-      "sha256": "b8a2f241fcefc9bd71efde14c255ee85cd859f7c640d67e1812bd398e6ebedf2"
+      "bytes": 4041,
+      "sha256": "b52a7f7643c7c8d883da9e4e335c4e07949711ec6ed101aadf66a73ed1692a4f"
     },
     {
       "caminho": "scripts/ativar-https-eventos.sh",
@@ -208,5 +208,6 @@
       "bytes": 2332,
       "sha256": "0b1d17d54072c0c066598d3cdcf41079618bdd3c4e3fa96379c12f8b40337b90"
     }
-  ]
+  ],
+  "prints_atualizados_em": "2026-12-11T16:54:46-03:00"
 }
