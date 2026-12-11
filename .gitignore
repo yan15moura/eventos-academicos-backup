@@ -1,0 +1,18 @@
+# Credenciais e arquivos privados
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+config/conexao.local.php
+
+# SQL descompactado: os arquivos .sql.xz são o backup versionado
+*.sql
+
+# Arquivos locais
+.DS_Store
+Thumbs.db
+__pycache__/
+.vscode/

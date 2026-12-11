@@ -1,0 +1,212 @@
+{
+  "criado_em": "2026-12-11T16:42:46-03:00",
+  "origem_codigo": "Projeto local no XAMPP; adaptação da raiz da VPS em scripts/home-na-raiz.sh.",
+  "origem_banco_atual": "Exportação atual do banco do PC. Não foi possível consultar o estado atual do banco na VPS por SSH.",
+  "eventos_no_banco_atual": 100,
+  "eventos_com_foto_no_banco_atual": 100,
+  "bancos": [
+    {
+      "arquivo": "database/eventos_academicos.sql.xz",
+      "descricao": "Banco atual do PC",
+      "bytes_sql": 219016902,
+      "bytes_xz": 801224,
+      "sha256_sql": "aebf13659900880c996e6d981f06f1e9b067d2038c6649476831a1f6f23967f3",
+      "sha256_xz": "7283b3cde061479dfc3b4b32d23b6ecb153c1dbcac2b77acb604cac31d8a00f0"
+    },
+    {
+      "arquivo": "backups/versao-enviada-vps/eventos_academicos.sql.xz",
+      "descricao": "SQL original enviado à VPS, compatível com o instalador publicar-eventos.sh",
+      "bytes_sql": 219016902,
+      "bytes_xz": 801224,
+      "sha256_sql": "089305cfe7369b0608e2ed2811ce9e0e3dfc77d3a6d86f5d46843e7491582d40",
+      "sha256_xz": "99998c403732062af76ee5a2f1be398856d121bf05f23f6f8157f61a20f5d060"
+    }
+  ],
+  "arquivos": [
+    {
+      "caminho": ".gitattributes",
+      "bytes": 87,
+      "sha256": "4937655b542236d3ae4951299552ed57c2a58b922b773b53a9407d2ccbf06cc4"
+    },
+    {
+      "caminho": ".gitignore",
+      "bytes": 235,
+      "sha256": "3359bc55d27be75fabcab22a0770c3b901de7fce45e238157694921ca6828988"
+    },
+    {
+      "caminho": "actions/atualizar_evento.php",
+      "bytes": 10010,
+      "sha256": "f1eeb12210dd2a4353866c9fb48d8b98711f39b842c1df964b2c5c904375ce01"
+    },
+    {
+      "caminho": "actions/excluir_evento.php",
+      "bytes": 1453,
+      "sha256": "2a4ca36b3c2787ffd7cb7145bbc945c9507db96d48bf22e853421e8ecca84a16"
+    },
+    {
+      "caminho": "actions/salvar_evento.php",
+      "bytes": 7733,
+      "sha256": "163815004fc0807643b26004184747c90e995eb3c4a19a18cf0449cd6598fff1"
+    },
+    {
+      "caminho": "backups/versao-enviada-vps/eventos-academicos.zip",
+      "bytes": 877762,
+      "sha256": "1c0f8a0fbedf2088051ac5ff65af1218178645c0fea5778e6d6de4a6352fef0f"
+    },
+    {
+      "caminho": "backups/versao-enviada-vps/eventos_academicos.sql.xz",
+      "bytes": 801224,
+      "sha256": "99998c403732062af76ee5a2f1be398856d121bf05f23f6f8157f61a20f5d060"
+    },
+    {
+      "caminho": "config/conexao.php",
+      "bytes": 420,
+      "sha256": "3b12347c097369c344856a8d1cb2fd6b8f1fced911ba488d0fee25c87b9a1e07"
+    },
+    {
+      "caminho": "css/style.css",
+      "bytes": 8777,
+      "sha256": "05b154ff0f05d6965a89135fcdb366de86250da4af57d9b37d1e630530ea929e"
+    },
+    {
+      "caminho": "database/eventos_academicos.sql.xz",
+      "bytes": 801224,
+      "sha256": "7283b3cde061479dfc3b4b32d23b6ecb153c1dbcac2b77acb604cac31d8a00f0"
+    },
+    {
+      "caminho": "docs/prints/cadastro.jpg",
+      "bytes": 29928,
+      "sha256": "64f2ef9386d0b81d54f162105afe9d376d40247df4f81a01df489536d47e3e0b"
+    },
+    {
+      "caminho": "docs/prints/conexao.jpg",
+      "bytes": 23147,
+      "sha256": "5fdfc6dee662dc936c121c782c232c38e131763458325a7a15de7ad5540dec98"
+    },
+    {
+      "caminho": "docs/prints/edicao.jpg",
+      "bytes": 35550,
+      "sha256": "7e82067dc739adf72fca14e260755274578ae76eefa145199d8bc3431bad90d0"
+    },
+    {
+      "caminho": "docs/prints/home-completa.jpg",
+      "bytes": 140345,
+      "sha256": "0d02c82eb91f5cb12e75ebe7e520293794e6cf06beeac8a626527c5e728c51e5"
+    },
+    {
+      "caminho": "docs/prints/home.jpg",
+      "bytes": 37070,
+      "sha256": "7fd7a31447bc31e59f2576fc9c2689f9644d7a25da83e668b949db480f895fc5"
+    },
+    {
+      "caminho": "docs/prints/lista-eventos.jpg",
+      "bytes": 96965,
+      "sha256": "6b11911e2ea4b458b5de8176741f9e0e363f3e8e4558adf904212d518a1ef27b"
+    },
+    {
+      "caminho": "docs/prints/obrigado.jpg",
+      "bytes": 20815,
+      "sha256": "688e54dfae6cdde145d814a60a60be4086c9c331612d36208389179f4b6bb351"
+    },
+    {
+      "caminho": "docs/prints/sobre.jpg",
+      "bytes": 22897,
+      "sha256": "7beb96b7b09c7b94ca82133dda9d79c2c8d356274b5a6a6c4772a28bc779decb"
+    },
+    {
+      "caminho": "docs/RESTAURO.md",
+      "bytes": 4960,
+      "sha256": "a645db59d8f3e50a9dcc2b2383a34a78ae86c6876c1b6b519bb0000575dfe2b4"
+    },
+    {
+      "caminho": "form_evento.php",
+      "bytes": 5427,
+      "sha256": "a2fe69467e59602057f8bc82ae9558eb5cb1a0991cb5280e155e2eb257725ba5"
+    },
+    {
+      "caminho": "images/evento-padrao.png",
+      "bytes": 1094920,
+      "sha256": "68c6c892921f0b25dd7c4b3ccda507dddd66943f0cdebb1818289786bd2e9cbd"
+    },
+    {
+      "caminho": "includes/footer.php",
+      "bytes": 116,
+      "sha256": "bd995574bd8d21c267debbc42cfbc4a0a65b0a0b31eca91872c47574bdbf913f"
+    },
+    {
+      "caminho": "includes/header.php",
+      "bytes": 788,
+      "sha256": "26023ceacff8b82c0bafeb228348c35b755c870ec0532740a4de9033204e87d6"
+    },
+    {
+      "caminho": "includes/menu.php",
+      "bytes": 279,
+      "sha256": "09f7a0a9cebb831df8899216874e7a8cb7a8acda79f8cb9f4991d1ce9c0e2f33"
+    },
+    {
+      "caminho": "index.php",
+      "bytes": 8911,
+      "sha256": "d1647f6118dd76dd5702d92880bf161c862b02f9ae85dcf87e5b4ddc0ac439cb"
+    },
+    {
+      "caminho": "pages/editar_evento.php",
+      "bytes": 7874,
+      "sha256": "29fb50e066deab12dc2c760927ddc965d47a1480ae0ba5a7536ee2638e4c0e6f"
+    },
+    {
+      "caminho": "pages/foto_evento.php",
+      "bytes": 943,
+      "sha256": "1e54b70b0d99ea4aef05884e4e1ccab7107e6a8029db2c382616af12f03e917b"
+    },
+    {
+      "caminho": "pages/lista_eventos.php",
+      "bytes": 4792,
+      "sha256": "452b0c5d47029a3acc81b8a9f90f06cc06367900b70a8750f7e81d10dd9a353c"
+    },
+    {
+      "caminho": "pages/sobre.php",
+      "bytes": 291,
+      "sha256": "09f9efd7ba3e16c13a5b568f5acf1fdce80cd983a1fca01b6f6b6579b2848da6"
+    },
+    {
+      "caminho": "pages/testar_conexao.php",
+      "bytes": 854,
+      "sha256": "e5fc3fcd4346da7c0c341fe3607c89f8e324442ec5181d8d749c1615eb675ab4"
+    },
+    {
+      "caminho": "README.md",
+      "bytes": 4004,
+      "sha256": "b8a2f241fcefc9bd71efde14c255ee85cd859f7c640d67e1812bd398e6ebedf2"
+    },
+    {
+      "caminho": "scripts/ativar-https-eventos.sh",
+      "bytes": 1648,
+      "sha256": "11f31a84e20a6950e202d4d630133ccc27931c91b5a6ed519d5e2d8db667b3b1"
+    },
+    {
+      "caminho": "scripts/home-na-raiz.sh",
+      "bytes": 3112,
+      "sha256": "128cbd0ee4fe7e8a6239abd83c6c46e4cd25901d599ad40c7b95ca6365f7aaf7"
+    },
+    {
+      "caminho": "scripts/port-knocking-web.sh",
+      "bytes": 2791,
+      "sha256": "93b4255a6aaebf841ad871af7cc370d623b0f18391cb0387663f9f9901eedde3"
+    },
+    {
+      "caminho": "scripts/publicar-eventos.sh",
+      "bytes": 7568,
+      "sha256": "f463abee1ee4e3a5807a8d4181497e9a4d86faa4467c7b7986a653d4d00e0538"
+    },
+    {
+      "caminho": "thx.php",
+      "bytes": 1121,
+      "sha256": "0bcd03b22e2618aeacbd7e8cbbbeef97da2f8167ba570e02a19d04fbffa32609"
+    },
+    {
+      "caminho": "tools/restaurar-banco.py",
+      "bytes": 2332,
+      "sha256": "0b1d17d54072c0c066598d3cdcf41079618bdd3c4e3fa96379c12f8b40337b90"
+    }
+  ]
+}
